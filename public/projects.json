@@ -5,5 +5,12 @@
     "description": "En app til at flippe en mønt.",
     "image": "/images/flipacoin.png",
     "webLink": "https://flipacoin.gustavfl13.workers.dev/"
+  },
+  {
+    "id": 2,
+    "title": "Julefrokost Leg",
+    "description": "En Julefrokost leg.",
+    "image": "/images/",
+    "webLink": "https://jule-frokost-leg.gustavfl13.workers.dev/"
   }
 ]
