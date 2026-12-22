@@ -1,8 +1,6 @@
 import "../styles/Footer.css";
 import { useEffect, useState } from "react";
 
-const APP_VERSION = "1.0.0";
-
 function Footer() {
 
 const [version, setVersion] = useState("");

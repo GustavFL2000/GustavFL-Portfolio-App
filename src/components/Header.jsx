@@ -11,12 +11,6 @@ function Header() {
           Hjem
         </Link>
         <Link
-          to="/Games"
-          className={location.pathname === "/Games" ? "active" : ""}
-        >
-          Spil
-        </Link>
-        <Link
           to="/Projects"
           className={location.pathname === "/Projects" ? "active" : ""}
         >

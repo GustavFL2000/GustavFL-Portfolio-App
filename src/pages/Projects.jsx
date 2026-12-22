@@ -23,7 +23,6 @@ function Projects() {
   return (
     <div className="project-container">
       <h1>Velkommen til projektsiden</h1>
-      <p>Her på siden ses mine færdige og igangværende ikke spil projekter.</p>
 
       <div className="project-grid">
         {projects.map((project) => (
@@ -68,6 +67,33 @@ function Projects() {
                   rel="noopener noreferrer"
                 >
                   Vis projekt på GitHub
+                </a>
+              </div>
+            )}
+
+            
+            {/* Windows */}
+            {selectedProject.windowsLink && (
+              <div className="download-link">
+                <a
+                  href={selectedProject.windowsLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Download til Windows
+                </a>
+              </div>
+            )}
+
+            {/* Mac */}
+            {selectedProject.macLink && (
+              <div className="download-link">
+                <a
+                  href={selectedProject.macLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Download til Mac
                 </a>
               </div>
             )}
