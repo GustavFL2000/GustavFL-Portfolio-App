@@ -13,14 +13,10 @@ function Home() {
         rel="noopener noreferrer"
       >
         <div className="link-display">
-          <p>Link til min GitHub</p>
-          <p>Klick mig!</p>
+          <p>GitHub</p>
+          <p>Klik her!</p>
         </div>
       </a>
-
-        <div className="home-image-container">
-          <img src="/images/Portfolio.png" alt="Portfolio" className="home-image" />
-        </div>
       
 
     </div>
